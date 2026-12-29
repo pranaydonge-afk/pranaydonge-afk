@@ -2,38 +2,68 @@
 
 ### Aspiring Data Scientist | Python Developer | Machine Learning Enthusiast
 
-I'm a B.Tech Computer Science and Engineering student passionate about Data Science, Machine Learning, and solving real-world problems using data.
+I'm a B.Tech Computer Science and Engineering student (2027 graduate) passionate about Data Science, Machine Learning, and building practical projects that solve real-world problems.
 
-- 🎓 B.Tech CSE | 2027 Graduate
+- 🎓 B.Tech Computer Science & Engineering | 2027
 - 🐍 Python Programming
-- 📊 Data Analysis and Visualization
-- 🤖 Machine Learning
-- 🌱 Currently improving my SQL and Data Science skills
+- 📊 Data Analysis & Visualization
+- 🤖 Supervised Machine Learning
+- 🗄️ SQL Fundamentals
+- 🌱 Continuously learning and improving my Data Science skills
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 - **Programming:** Python
 - **Libraries:** NumPy, Pandas, Matplotlib, Seaborn
-- **Machine Learning:** Linear Regression, Logistic Regression, Decision Tree, Random Forest
+- **Machine Learning:** Linear Regression, Logistic Regression, Decision Tree, Random Forest, KNN
+- **Model Evaluation:** Accuracy, Precision, Recall, F1-Score, ROC-AUC
+- **Data Handling:** Data Cleaning, EDA, Feature Engineering
 - **Database:** Basic SQL
 - **Tools:** Jupyter Notebook, VS Code, Git, GitHub
 - **Web Development:** Flask, HTML, CSS
 
-## Featured Project
+## 🚀 Featured Projects
 
-### Customer Churn Prediction System
+### 1. 🩺 Diabetes Prediction System
+Machine Learning classification project that predicts diabetes using patient health-related data.
 
-A Machine Learning project that predicts whether a telecom customer is likely to leave the company.
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Random Forest
 
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, Random Forest, SMOTEENN, Flask.
+[View Project](https://github.com/pranaydonge-afk/diabetes-prediction-system)
 
-[View Project on GitHub](https://github.com/pranaydonge-afk/customer-churn-prediction)
+### 2. 📉 Customer Churn Prediction System
+Machine Learning project that predicts telecom customer churn and helps identify customers who may leave a service.
 
-## Connect With Me
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Random Forest, SMOTEENN, Flask
+
+[View Project](https://github.com/pranaydonge-afk/customer-churn-prediction)
+
+### 3. 🤖 KNN Machine Learning Practice
+Hands-on implementation of the K-Nearest Neighbors algorithm using different datasets, preprocessing techniques, and model evaluation methods.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, StandardScaler, KNN
+
+[View Project](https://github.com/pranaydonge-afk/KNN-Machine-Learning-Practice)
+
+### 4. 📚 Supervised Machine Learning Practice
+A collection of 24 hands-on projects covering supervised machine learning algorithms and practical implementations.
+
+**Technologies:** Python, NumPy, Pandas, Scikit-learn, Machine Learning
+
+[View Project](https://github.com/pranaydonge-afk/supervised-machine-learning-practice)
+
+## 📈 Currently Learning
+
+- Advanced Machine Learning
+- XGBoost
+- SQL for Data Analysis
+- Model Optimization and Hyperparameter Tuning
+
+## 🔗 Connect With Me
 
 - **GitHub:** [pranaydonge-afk](https://github.com/pranaydonge-afk)
 - **LinkedIn:** [Pranay Donge](https://www.linkedin.com/in/pranay-donge-a8b13a31b/)
 
 ---
 
-⭐ Thanks for visiting my profile!
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and projects.
