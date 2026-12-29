@@ -38,20 +38,6 @@ Machine Learning project that predicts telecom customer churn and helps identify
 
 [View Project](https://github.com/pranaydonge-afk/customer-churn-prediction)
 
-### 3. 🤖 KNN Machine Learning Practice
-Hands-on implementation of the K-Nearest Neighbors algorithm using different datasets, preprocessing techniques, and model evaluation methods.
-
-**Technologies:** Python, Pandas, NumPy, Scikit-learn, StandardScaler, KNN
-
-[View Project](https://github.com/pranaydonge-afk/KNN-Machine-Learning-Practice)
-
-### 4. 📚 Supervised Machine Learning Practice
-A collection of 24 hands-on projects covering supervised machine learning algorithms and practical implementations.
-
-**Technologies:** Python, NumPy, Pandas, Scikit-learn, Machine Learning
-
-[View Project](https://github.com/pranaydonge-afk/supervised-machine-learning-practice)
-
 ## 📈 Currently Learning
 
 - Advanced Machine Learning
